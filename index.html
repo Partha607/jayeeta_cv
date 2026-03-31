@@ -44,6 +44,7 @@
                 background-color: white !important;
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
+                font-size: 0.95rem; /* Slightly smaller text for print */
             }
             .no-print {
                 display: none !important;
@@ -57,9 +58,14 @@
             .print-break-inside-avoid {
                 break-inside: avoid;
             }
-            /* Adjust spacing for print */
-            .print-px-8 { padding-left: 2rem !important; padding-right: 2rem !important; }
-            .print-py-6 { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; }
+            /* Aggressive space saving for print to keep it on one page */
+            header { padding: 1.5rem 2rem !important; }
+            header img { width: 8rem !important; height: 8rem !important; }
+            .py-10 { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; }
+            .gap-10 { gap: 1.25rem !important; }
+            .gap-6 { gap: 0.75rem !important; }
+            .p-5 { padding: 0.75rem 1rem !important; }
+            .mb-6 { margin-bottom: 1rem !important; }
         }
 
         /* Custom scrollbar */
@@ -168,7 +174,7 @@
             </section>
 
             <!-- Skills & Competencies -->
-            <section>
+            <section class="print-break-inside-avoid">
                 <div class="flex items-center gap-4 mb-6">
                     <div class="w-10 h-0.5 bg-law-accent"></div>
                     <h3 class="text-2xl font-serif font-bold text-law-navy uppercase tracking-wider">Core Legal Competencies</h3>
