@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jayeeta Marak - Advocate CV</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Lato', 'sans-serif'],
+                    },
+                    colors: {
+                        law: {
+                            navy: '#1a2942',
+                            lightNavy: '#2c3e5d',
+                            accent: '#d4af37', // Subtle gold
+                            gray: '#f3f4f6',
+                            text: '#374151'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Print-specific styles to ensure the CV looks perfect on A4 */
+        @media print {
+            body {
+                background-color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .page-container {
+                box-shadow: none !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                max-width: 100% !important;
+            }
+            .print-break-inside-avoid {
+                break-inside: avoid;
+            }
+            /* Adjust spacing for print */
+            .print-px-8 { padding-left: 2rem !important; padding-right: 2rem !important; }
+            .print-py-6 { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; }
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1a2942;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-law-text font-sans antialiased">
+
+    <!-- Print Button (Hidden on Print) -->
+    <button onclick="window.print()" class="no-print fixed bottom-8 right-8 bg-law-navy hover:bg-law-lightNavy text-white font-bold py-3 px-6 rounded-full shadow-lg transition-all duration-300 flex items-center gap-2 z-50 hover:scale-105">
+        <i class="fas fa-print"></i> Print CV
+    </button>
+
+    <!-- Main CV Container -->
+    <main class="page-container max-w-5xl mx-auto bg-white shadow-2xl my-10 overflow-hidden md:rounded-lg">
+        
+        <!-- Header Section -->
+        <header class="bg-law-navy text-white print-px-8 px-10 py-12 flex flex-col md:flex-row items-center md:items-start gap-8 border-b-8 border-law-accent">
+            
+            <!-- Profile Image -->
+            <div class="flex-shrink-0">
+                <img src="profile_img_1%20-%20cropped.png" alt="Jayeeta Marak" class="w-48 h-48 rounded-full object-cover border-4 border-law-accent shadow-xl bg-white" onerror="this.src='https://ui-avatars.com/api/?name=Jayeeta+Marak&background=d4af37&color=1a2942&size=200'">
+            </div>
+            
+            <!-- Title & Contact Info -->
+            <div class="flex-grow text-center md:text-left pt-2">
+                <h1 class="text-5xl font-serif font-bold tracking-wide mb-2">Jayeeta Marak</h1>
+                <h2 class="text-2xl font-serif italic text-law-accent mb-6">Advocate</h2>
+                
+                <div class="flex flex-col md:flex-row flex-wrap gap-y-3 gap-x-8 text-sm md:text-base font-light">
+                    <div class="flex items-center justify-center md:justify-start gap-3">
+                        <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">
+                            <i class="fas fa-phone text-law-accent"></i>
+                        </div>
+                        <span>+91 9577844951</span>
+                    </div>
+                    <div class="flex items-center justify-center md:justify-start gap-3">
+                        <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">
+                            <i class="fas fa-envelope text-law-accent"></i>
+                        </div>
+                        <a href="mailto:jayeeta.24@nluassam.ac.in" class="hover:text-law-accent transition-colors">jayeeta.24@nluassam.ac.in</a>
+                    </div>
+                    <div class="flex items-center justify-center md:justify-start gap-3">
+                        <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">
+                            <i class="fas fa-map-marker-alt text-law-accent"></i>
+                        </div>
+                        <span>Assam, India</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Body Section -->
+        <div class="print-px-8 px-10 py-10 flex flex-col gap-10">
+
+            <!-- Professional Summary -->
+            <section class="print-break-inside-avoid">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-10 h-0.5 bg-law-accent"></div>
+                    <h3 class="text-2xl font-serif font-bold text-law-navy uppercase tracking-wider">Professional Profile</h3>
+                </div>
+                <p class="text-gray-700 leading-relaxed text-justify">
+                    Dedicated and detail-oriented newly graduated Advocate with a solid foundation in law, currently advancing expertise through an LLM in Business Law. Demonstrated proficiency in comprehensive legal research, meticulous contract drafting, and accurate statutory interpretation. Adept at building strong case arguments, evaluating evidence effectively, and maintaining empathetic, clear communication to build client trust.
+                </p>
+            </section>
+
+            <!-- Education -->
+            <section class="print-break-inside-avoid">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-10 h-0.5 bg-law-accent"></div>
+                    <h3 class="text-2xl font-serif font-bold text-law-navy uppercase tracking-wider">Education</h3>
+                </div>
+                
+                <div class="space-y-6 border-l-2 border-law-gray ml-2 pl-6">
+                    <!-- LLM -->
+                    <div class="relative">
+                        <div class="absolute w-4 h-4 bg-law-accent rounded-full -left-[1.95rem] top-1 border-4 border-white"></div>
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
+                            <h4 class="text-xl font-bold text-law-navy">Master of Laws (LLM)</h4>
+                            <span class="text-law-accent font-semibold text-sm bg-law-navy px-3 py-1 rounded-full w-max mt-2 md:mt-0">August 2024 – Present</span>
+                        </div>
+                        <p class="text-lg font-serif italic text-gray-700">National Law University and Judicial Academy, Assam</p>
+                        <p class="text-gray-600 mt-1"><i class="fas fa-book-open mr-2 text-law-accent/70"></i>Specialization: Studying Business Law</p>
+                    </div>
+
+                    <!-- LLB -->
+                    <div class="relative">
+                        <div class="absolute w-4 h-4 bg-gray-300 rounded-full -left-[1.95rem] top-1 border-4 border-white"></div>
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
+                            <h4 class="text-xl font-bold text-law-navy">Bachelor of Laws (LLB)</h4>
+                            <span class="text-gray-500 font-semibold text-sm">August 2019 – July 2023</span>
+                        </div>
+                        <p class="text-lg font-serif italic text-gray-700">University Law College, Gauhati University, Assam</p>
+                        <p class="text-gray-600 mt-1"><i class="fas fa-graduation-cap mr-2 text-law-accent/70"></i>Final Grade: 58%</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills & Competencies -->
+            <section>
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-10 h-0.5 bg-law-accent"></div>
+                    <h3 class="text-2xl font-serif font-bold text-law-navy uppercase tracking-wider">Core Legal Competencies</h3>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Skill Item -->
+                    <div class="bg-law-gray p-5 rounded-md border-l-4 border-law-navy print-break-inside-avoid shadow-sm hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-law-navy text-lg mb-2 flex items-center gap-2">
+                            <i class="fas fa-file-signature text-law-accent"></i> Contract Drafting
+                        </h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">Drafts, reviews, and negotiates various contracts, ensuring legal compliance and client protection.</p>
+                    </div>
+
+                    <!-- Skill Item -->
+                    <div class="bg-law-gray p-5 rounded-md border-l-4 border-law-navy print-break-inside-avoid shadow-sm hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-law-navy text-lg mb-2 flex items-center gap-2">
+                            <i class="fas fa-search text-law-accent"></i> Legal Research
+                        </h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">Performs comprehensive legal research using Westlaw, LexisNexis, and other resources to build strong case arguments.</p>
+                    </div>
+
+                    <!-- Skill Item -->
+                    <div class="bg-law-gray p-5 rounded-md border-l-4 border-law-navy print-break-inside-avoid shadow-sm hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-law-navy text-lg mb-2 flex items-center gap-2">
+                            <i class="fas fa-pen-nib text-law-accent"></i> Legal Writing
+                        </h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">Crafts clear, concise, and persuasive legal documents, including briefs, motions, and pleadings.</p>
+                    </div>
+
+                    <!-- Skill Item -->
+                    <div class="bg-law-gray p-5 rounded-md border-l-4 border-law-navy print-break-inside-avoid shadow-sm hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-law-navy text-lg mb-2 flex items-center gap-2">
+                            <i class="fas fa-comments text-law-accent"></i> Client Communication
+                        </h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">Maintains clear and empathetic communication with clients, explaining complex legal issues in accessible language.</p>
+                    </div>
+
+                    <!-- Skill Item -->
+                    <div class="bg-law-gray p-5 rounded-md border-l-4 border-law-navy print-break-inside-avoid shadow-sm hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-law-navy text-lg mb-2 flex items-center gap-2">
+                            <i class="fas fa-ear-listen text-law-accent"></i> Active Listening
+                        </h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">Actively listens and accurately interprets client needs, building trust and developing tailored legal strategies.</p>
+                    </div>
+
+                    <!-- Skill Item -->
+                    <div class="bg-law-gray p-5 rounded-md border-l-4 border-law-navy print-break-inside-avoid shadow-sm hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-law-navy text-lg mb-2 flex items-center gap-2">
+                            <i class="fas fa-gavel text-law-accent"></i> Legal Analysis
+                        </h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">Analyzes complex legal issues, identifies key facts, and develops legally sound arguments.</p>
+                    </div>
+
+                    <!-- Skill Item -->
+                    <div class="bg-law-gray p-5 rounded-md border-l-4 border-law-navy print-break-inside-avoid shadow-sm hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-law-navy text-lg mb-2 flex items-center gap-2">
+                            <i class="fas fa-scale-balanced text-law-accent"></i> Evidence Evaluation
+                        </h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">Evaluates and presents evidence effectively, ensuring admissibility and persuasive impact.</p>
+                    </div>
+
+                    <!-- Skill Item -->
+                    <div class="bg-law-gray p-5 rounded-md border-l-4 border-law-navy print-break-inside-avoid shadow-sm hover:shadow-md transition-shadow">
+                        <h4 class="font-bold text-law-navy text-lg mb-2 flex items-center gap-2">
+                            <i class="fas fa-book text-law-accent"></i> Statutory Interpretation
+                        </h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">Interprets statutory and case law accurately, applying legal principles to specific scenarios.</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Languages -->
+            <section class="print-break-inside-avoid mb-6">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-10 h-0.5 bg-law-accent"></div>
+                    <h3 class="text-2xl font-serif font-bold text-law-navy uppercase tracking-wider">Languages</h3>
+                </div>
+                
+                <div class="flex flex-wrap gap-4">
+                    <div class="flex-1 min-w-[200px] bg-white border border-gray-200 p-4 rounded-md shadow-sm flex items-center justify-between">
+                        <span class="font-bold text-law-navy">Assamese</span>
+                        <span class="text-xs font-semibold bg-law-accent/20 text-law-navy px-2 py-1 rounded">Mother Tongue</span>
+                    </div>
+                    <div class="flex-1 min-w-[200px] bg-white border border-gray-200 p-4 rounded-md shadow-sm flex items-center justify-between">
+                        <span class="font-bold text-law-navy">Garo</span>
+                        <span class="text-xs font-semibold bg-law-accent/20 text-law-navy px-2 py-1 rounded">Mother Tongue</span>
+                    </div>
+                    <div class="flex-1 min-w-[200px] bg-white border border-gray-200 p-4 rounded-md shadow-sm flex items-center justify-between">
+                        <span class="font-bold text-law-navy">English</span>
+                        <span class="text-xs font-semibold bg-law-lightNavy/10 text-law-lightNavy px-2 py-1 rounded">Native Proficiency</span>
+                    </div>
+                    <div class="flex-1 min-w-[200px] bg-white border border-gray-200 p-4 rounded-md shadow-sm flex items-center justify-between">
+                        <span class="font-bold text-law-navy">Hindi</span>
+                        <span class="text-xs font-semibold bg-law-lightNavy/10 text-law-lightNavy px-2 py-1 rounded">Native Proficiency</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
